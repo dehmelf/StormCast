@@ -1,0 +1,1 @@
+Kubernetes manifests placeholder. Add Deployments, Services, and HPA here for each service. 
